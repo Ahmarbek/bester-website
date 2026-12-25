@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" width="200" height="100">
+  <rect width="100%" height="100%" fill="#ffffff" rx="10"/>
+  <circle cx="100" cy="38" r="26" fill="#841c26" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="100" cy="38" r="22" fill="#ffffff"/>
+  <path d="M 88 38 L 98 38 M 93 33 L 93 43" stroke="#dc2626" stroke-width="3"/>
+  <path d="M 103 28 Q 112 32 105 38 Q 112 44 105 48" fill="none" stroke="#1e3a8a" stroke-width="3"/>
+  <text x="100" y="86" font-family="Arial, sans-serif" font-weight="900" font-size="13" fill="#0f172a" text-anchor="middle" letter-spacing="2">ALFA ROMEO</text>
+</svg>

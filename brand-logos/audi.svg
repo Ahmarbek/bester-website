@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" width="200" height="100">
+  <rect width="100%" height="100%" fill="#ffffff" rx="10"/>
+  <g fill="none" stroke="#1e293b" stroke-width="5.5" transform="translate(15, 10)">
+    <circle cx="34" cy="40" r="22"/>
+    <circle cx="64" cy="40" r="22"/>
+    <circle cx="94" cy="40" r="22"/>
+    <circle cx="124" cy="40" r="22"/>
+  </g>
+  <text x="100" y="86" font-family="Montserrat, Arial, sans-serif" font-weight="900" font-size="16" fill="#0f172a" text-anchor="middle" letter-spacing="3">AUDI</text>
+</svg>
